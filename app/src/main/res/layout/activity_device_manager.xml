@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/bg_gradient">
+
+    <ImageView
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_phone"
+        android:layout_gravity="center_horizontal"
+        android:contentDescription="@null" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="20dp"
+        android:text="@string/batch_hint"
+        android:textColor="@color/zesty_text_sec"
+        android:gravity="center" />
+
+    <Button
+        android:id="@+id/btnBatchStart"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="@string/start_all"
+        android:backgroundTint="@color/zesty_success"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnBatchStop"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="10dp"
+        android:text="@string/stop_all"
+        android:backgroundTint="@color/zesty_error"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnBatchFf"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="10dp"
+        android:text="@string/install_ff_all"
+        android:backgroundTint="@color/zesty_primary"
+        android:textColor="@color/white" />
+</LinearLayout>
