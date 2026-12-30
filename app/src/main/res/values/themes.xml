@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ZestyCloud" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/zesty_primary</item>
+        <item name="colorPrimaryDark">@color/zesty_primary_dark</item>
+        <item name="colorSecondary">@color/zesty_accent</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">@color/zesty_bg</item>
+        <item name="android:navigationBarColor">@color/zesty_bg</item>
+        <item name="android:windowBackground">@color/zesty_bg</item>
+        <item name="colorSurface">@color/zesty_surface</item>
+        <item name="colorOnSurface">@color/zesty_text</item>
+        <item name="android:colorBackground">@color/zesty_bg</item>
+        <item name="materialButtonStyle">@style/Widget.Zesty.Button</item>
+    </style>
+
+    <style name="Widget.Zesty.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/zesty_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">10dp</item>
+    </style>
+
+    <style name="Theme.ZestyCloud.AppBarOverlay" parent="ThemeOverlay.Material3.Dark.ActionBar" />
+    <style name="Theme.ZestyCloud.PopupOverlay" parent="ThemeOverlay.Material3.Dark" />
+</resources>
